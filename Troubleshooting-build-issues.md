@@ -12,4 +12,4 @@ A lot of ClojureScript code does not need the browser in order to be tested. In 
                         :compiler {:output-to "tests.js"}}]})
 ```
 
-In order for the test build to properly resolve libraries referenced in the test code the :source-path for your library must be precise -_ the namespace segments of your library must match up to the directory structure_.
+In order for the test build to properly resolve libraries referenced in the test code the :source-path for your library must be precise - _the namespace segments of your library must match up to the directory structure_.
