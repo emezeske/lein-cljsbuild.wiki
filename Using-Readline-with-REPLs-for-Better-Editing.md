@@ -4,7 +4,7 @@ By default, the REPLs provided by the lein-cljsbuild REPL commands only have ver
 rlwrap -r -m -q '\\"' -b "(){}[],^%3@\\";:'" lein trampoline cljsbuild <repl-command>
 ```
 
-To avoid the tediousness of pasting the above command each time you wish to start a REPL, you might want to add a simple wrapper script to your `$PATH`.  I put this script in `~/bin/cljs-repl`.  Don't forget to make it executable!
+(Note that on Mac OS, you may have to omit the -q).  To avoid the tediousness of pasting the above command each time you wish to start a REPL, you might want to add a simple wrapper script to your `$PATH`.  I put this script in `~/bin/cljs-repl`.  Don't forget to make it executable!
 
 ```bash
 #!/bin/bash
