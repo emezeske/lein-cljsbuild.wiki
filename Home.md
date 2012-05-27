@@ -6,3 +6,4 @@ and
 for official documentation.
 
 [[Troubleshooting Build Issues]]
+[[Using a Git Checkout of the ClojureScript Compiler]]
