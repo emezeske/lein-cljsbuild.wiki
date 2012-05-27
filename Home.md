@@ -8,3 +8,5 @@ for official documentation.
 [[Troubleshooting Build Issues]]
 
 [[Using a Git Checkout of the ClojureScript Compiler]]
+
+[[Using Readline with REPLs for Better Editing]]
