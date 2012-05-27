@@ -1,0 +1,14 @@
+By default, the REPLs provided by the lein-cljsbuild REPL commands only have very basic command-line editing support, and are rather painful to use.  If you have [rlwrap](http://utopia.knoware.nl/~hlub/rlwrap/) installed, though, you can enable rich command-line editing by running something like this:
+
+```bash
+rlwrap -r -m -q '\\"' -b "(){}[],^%3@\\";:'" lein trampoline cljsbuild <repl-command>
+```
+
+To avoid the tediousness of pasting the above command each time you wish to start a REPL, you might want to add a simple wrapper script to your `$PATH`.  I put this script in `~/bin/cljs-repl`.  Don't forget to make it executable!
+
+```bash
+#!/bin/bash
+rlwrap -r -m -q '\\"' -b "(){}[],^%3@\\";:'" lein trampoline cljsbuild repl-$1
+```
+
+Now you can run `cljs-repl rhino`, `cljs-repl listen`, etc, and have full readline support.
