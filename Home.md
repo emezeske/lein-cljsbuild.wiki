@@ -10,3 +10,5 @@ for official documentation.
 [[Using a Git Checkout of the ClojureScript Compiler]]
 
 [[Using Readline with REPLs for Better Editing]]
+
+[[Using lein-cljsbuild within Emacs]]
