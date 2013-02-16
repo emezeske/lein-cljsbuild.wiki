@@ -1,4 +1,4 @@
-By default, the REPLs provided by the lein-cljsbuild REPL commands only have very basic command-line editing support, and are rather painful to use.  If you have [rlwrap](http://utopia.knoware.nl/~hlub/rlwrap/) installed, though, you can enable rich command-line editing by running something like this (note that these examples were written using rlwrap version 0.37):
+By default, the REPLs provided by the lein-cljsbuild REPL commands only have very basic command-line editing support, and are rather painful to use.  However, if you have [rlwrap](http://utopia.knoware.nl/~hlub/rlwrap/) installed (on Ubuntu or Mac you can use [apt-get](https://help.ubuntu.com/8.04/serverguide/apt-get.html) or [brew](http://mxcl.github.com/homebrew/) to install it), you can enable rich command-line editing by running something like this (note that these examples were written using rlwrap version 0.37):
 
 ```bash
 rlwrap -r -m -q '\\"' -b "(){}[],^%3@\\";:'" lein trampoline cljsbuild <repl-command>
