@@ -6,18 +6,7 @@ If you already have a checkout of the compiler, you could create a symlink inste
 
     $ cd comp && ln -s ../../path/to/clojurescript clojurescript
 
-Either way, once you have the checkout setup, you need to configure Leiningen to put it on the classpath.  The method for doing this varies depending on your Leiningen version.
-
-## Leiningen 1.x
-
-Add the necessary clojurescript source directories to the classpath via `:extra-classpath-dirs`:
-
-```clojure
-(defproject example "0.0.0"
-  {:extra-classpath-dirs
-    ["comp/clojurescript/src/clj"
-     "comp/clojurescript/src/cljs"]}})
-```
+Either way, once you have the checkout setup, you need to configure Leiningen to put it on the classpath.
 
 ## Leiningen 2.x
 
