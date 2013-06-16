@@ -2,4 +2,4 @@ For Emacs the minor mode [cljsbuild-mode](https://github.com/kototama/cljsbuild-
 
 It can be installed by typing **M-x package-install RET** and then entering **cljsbuild-mode**.
 
-Once installed, launch a terminal with M-x term, enter the **lein cljbuild auto** command and activate the cljsbuild-mode by typing **M-x cljsbuild-mode**.
+Once installed, launch a terminal with M-x term, enter the ```lein cljsbuild auto``` command and activate the cljsbuild-mode by typing **M-x cljsbuild-mode**.
