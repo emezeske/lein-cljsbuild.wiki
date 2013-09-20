@@ -19,3 +19,5 @@ Add the necessary clojurescript source directories to the classpath via `:source
      "comp/clojurescript/src/clj"
      "comp/clojurescript/src/cljs"]}})
 ```
+
+For more recent clojurescript compilers, you'll also need [tools.reader](https://github.com/clojure/tools.reader) as a dependecy.
