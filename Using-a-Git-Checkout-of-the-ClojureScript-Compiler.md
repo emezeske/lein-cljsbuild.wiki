@@ -21,3 +21,10 @@ Add the necessary clojurescript source directories to the classpath via `:source
 ```
 
 For more recent clojurescript compilers, you'll also need [tools.reader](https://github.com/clojure/tools.reader) as a dependency.
+
+When running lein-cljsbuild with these modifications to your project file, lein-cljsbuild may emit the following message:
+
+     WARNING: It appears your project does not contain a ClojureScript dependency. One will be provided
+     for you by lein-cljsbuild, but it is strongly recommended that you add your own...
+
+Disregard this warning.
