@@ -12,3 +12,9 @@ rlwrap -r -m -q '\\"' -b "(){}[],^%3@\\\";:'" lein trampoline cljsbuild repl-$1
 ```
 
 Now you can run `cljs-repl rhino`, `cljs-repl listen`, etc, and have full readline support.
+
+# OR JUST for rlwrap 0.41
+```bash
+#!/bin/bash
+rlwrap lein trampoline cljsbuild repl-$1
+```
