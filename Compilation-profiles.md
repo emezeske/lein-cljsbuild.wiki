@@ -21,3 +21,20 @@ First example - mix-in profile with common parameters for "main" build:
     {:optimizations :advanced}}]
   })
 ```
+
+## Compiling without optimizations
+Although "whitespace" optimization level is sufficiently fast for development, one may want to compile without optimizations at all. Setting optimization parameters to "none" generates JavaScript file that contains only "require" calls and top-level code. Files layout in this case differ from one of other optimization options (whitespace, simple, advanced) which generate single file.
+
+To have same entry point file with "none" optimizations as in other cases one need to specify ```[:compiler :main]``` option. To ensure that cross references ("require" calls) work as expected output files should be written appropriately. Configuration example:
+```clojure
+(defproject .....
+  :resource-paths ["resources" "target/resources"]
+  :cljsbuild
+  {:source-paths ["src-cljs"]
+   :compiler {
+    :optimizations :none
+    :asset-path "/js"
+    :main "a-project.main" ; Cljs "main" namespace    
+    :output-dir "target/resources/public/js" ; Root of served javascript resources
+}})
+```
