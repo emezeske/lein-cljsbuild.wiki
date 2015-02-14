@@ -29,11 +29,8 @@ Second example - override default parameters (development parameters by default,
    {:source-paths ["src-cljs"]
     :compiler {:asset-path "/js"
                :optimizations :whitespace}}}
-
  :profiles
- {:uberjar
-  [:cljs-shared ; Mix-in common parameters
-   {:cljsbuild {:builds {:main ; Release parameters
-    {:optimizations :advanced}}}}]
-  })
+ {:uberjar  
+  {:cljsbuild {:builds {:main ; Release parameters
+   {:optimizations :advanced}}}}})
 ```
