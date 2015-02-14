@@ -21,16 +21,3 @@ First example - mix-in profile with common parameters for "main" build:
     {:optimizations :advanced}}]
   })
 ```
-
-Second example - override default parameters (development parameters by default, optimizations for uberjar):
-```clojure
-(defproject ......
- :cljsbuild {:builds {:main
-   {:source-paths ["src-cljs"]
-    :compiler {:asset-path "/js"
-               :optimizations :whitespace}}}
- :profiles
- {:uberjar  
-  {:cljsbuild {:builds {:main ; Release parameters
-   {:optimizations :advanced}}}}})
-```
